@@ -3,8 +3,11 @@ import {
   Calendar,
   Globe,
   GraduationCap,
+  ShieldCheck,
   Sparkles,
   Users,
+
+
   type LucideIcon,
 } from "lucide-react";
 
@@ -114,6 +117,24 @@ export const programmes: Programme[] = [
       "By scaling these efforts nationwide, we aim to grow a purposeful, value-driven ecosystem where all Singaporeans can confidently shape our AI-enabled future and champion technology for the greater societal good.",
     icon: Calendar,
   },
+
+
+  {
+    id: "scam-ready-asean",
+    title: "Scam Ready ASEAN",
+    url: "https://scamreadyasean.aisingapore.org ",
+    collaborators: ["ASEAN Foundation", "Google.org"],
+    targetCountries: "Singapore",
+    highlights: [
+      "Equip 7,000+ youths, parents, caregivers, educators and seniors in Singapore to recognise and respond to online scams, including AI-powered ones",
+      "Train 30+ Master Trainers to deliver in-depth scam-awareness training within their own communities",
+      "Mobilise 5+ ASEAN Digital GrandPals to bring the Be Scam Ready game to seniors and adults in their communities",
+      "Convene a national policy dialogue with the government, industry and community partners on tackling online scams",
+    ],
+    testimonial: null,
+    icon: ShieldCheck,
+  },
+
 ];
 
 export type UpcomingProgramme = {
